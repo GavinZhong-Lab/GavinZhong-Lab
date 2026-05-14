@@ -28,5 +28,7 @@ TypeScript · React · Next.js · Python · Node.js · PostgreSQL · Redis · Do
 
 ## Contact
 
-* X/Twitter (coming soon)
+* X/Twitter
+  - GavinGhz
 * Email
+  - ghgavin664@gmail.com
